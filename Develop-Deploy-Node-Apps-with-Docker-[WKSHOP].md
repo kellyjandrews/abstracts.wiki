@@ -24,3 +24,9 @@ While this workshop is specific to Node applications, the final source code will
 
 Some general understanding of Node will be helpful for parts of the presentation.
 Configuration files in YAML format will be used, some overview will be provided. I love developing with Docker, and love to show others how to use it.
+
+| Conference | Accepted  | Presentation Date  |
+|---|---|---|
+|Tulsa School of Dev|Yes|7/20/17|
+|Kansas City Developer Conference 2017|No|--|
+|Music City Code 2017|No|--|
