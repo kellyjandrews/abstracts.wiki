@@ -10,3 +10,6 @@ Good list https://github.com/chantastic/reactpatterns.com
 
 ## Surely You Jest!
 Jest as testing tool stuff
+
+## Redux In Action
+Redux concepts in general
