@@ -1,5 +1,6 @@
 ## Power Up Your Pull Requests
 Integrations, status checks, tools, how to make it more awesome
+List of integrations - https://github.com/works-with
 
 ## Streamline Development to Production with Docker
 Test, Integrate etc using Docker as your pipeline tool
