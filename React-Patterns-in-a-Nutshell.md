@@ -1,1 +1,2 @@
+## Abstract
 If you have been developing applications with JavaScript, there is no doubt you have crossed paths with React at some point. Over the last couple of years, many standard patterns have emerged and evolved. Do you know when to use them, and what makes one a better option over another?  Let's take some time to dive in and explore these patterns, and walk away with an arsenal of tools at your disposal to get the most out of your components.
