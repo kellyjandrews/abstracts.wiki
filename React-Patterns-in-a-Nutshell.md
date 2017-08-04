@@ -6,5 +6,7 @@ This talk with cover many various patterns, including stateless functions, highe
 
 ## Notes
 
-| Conference | Accepted  | Presentation Date  |
+| Conference/Meetup | Accepted  | Presentation Date  |
 |---|---|---|
+| DCJS | Yes | |
+| Atlanta Javascript | Yes | |
