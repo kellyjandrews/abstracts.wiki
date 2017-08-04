@@ -11,6 +11,6 @@ Kelly now fights for JavaScript, testable code, and fast delivery. In his free t
 ![](https://en.gravatar.com/userimage/2506523/d9bb31e1ebbde6eea033243020aab523.jpg?size=300)
 
 ### Social Links
-* Twitter: https://twitter.com/settings/account
+* Twitter: https://twitter.com/kellyjandrews
 * Github: https://github.com/kellyjandrews
 * LinkedIn: https://www.linkedin.com/in/kjandrews/
