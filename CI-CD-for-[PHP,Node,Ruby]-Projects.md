@@ -4,7 +4,7 @@ Building software these days has changed in dramatic ways, increasing the pressu
 In this talk, we will take an application, Dockerize and run it locally, then test and deploy using Codeship, as well as presenting some best practices around CI/CD. You should walk away with the information you need to switch to a workflow designed for fast delivery.
 
 
-| Conference | Accepted  | Presentation Date  |
+| Conference/Meetup | Accepted  | Presentation Date  |
 |---|---|---|
 | Node.DC | Yes | 5-18-17 |
 | North Atlanta JavaScript and Web Dev | Yes | 6-7-17 |
