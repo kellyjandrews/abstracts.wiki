@@ -6,6 +6,10 @@ Kelly J Andrews is the Developer Advocate at Codeship. Kelly has been tinkering 
 
 Kelly now fights for JavaScript, testable code, and fast delivery. In his free time you can find him singing karaoke, performing magic, or cheering for the Fighting Irish.
 
+### Headshot
+
+![](https://en.gravatar.com/userimage/2506523/d9bb31e1ebbde6eea033243020aab523.jpg?size=300)
+
 ### Social Links
 * Twitter: https://twitter.com/settings/account
 * Github: https://github.com/kellyjandrews
