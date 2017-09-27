@@ -1,0 +1,1 @@
+In this talk, Kelly will walk through utilizing Docker through the entire development lifecycle.  He will walk through a sample application to demonstrate how development teams can build, test, and deploy faster using Docker, Docker Compose, and Docker Hub. 
