@@ -8,5 +8,5 @@ This talk with cover many various patterns, including stateless functions, highe
 
 | Conference/Meetup | Accepted  | Presentation Date  |
 |---|---|---|
-| DCJS | Yes | |
-| Atlanta Javascript | Yes | |
+| DCJS | Yes | 8-10-17 |
+| Atlanta Javascript | Yes | 8-21-17 |
