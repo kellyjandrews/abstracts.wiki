@@ -12,4 +12,4 @@ In this talk, we will take an application, Dockerize and run it locally, then te
 | SeaPHP | Yes | 7-11-17 |
 | Javascript NYC | Yes | 7-27-17 |
 | San Diego JS | Yes | 8-1-17 |
-| Atlanta Ruby | Yes | |
+| Atlanta Ruby | Yes | 8-9-17 |
