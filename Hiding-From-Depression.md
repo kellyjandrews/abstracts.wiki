@@ -7,3 +7,8 @@ As developers, we all go through times of great isolation and intense pressures.
 The truth is, we can't hide. Depression has a way of finding its target regardless of how clever you think you are. What we need to get better at is recognizing the patterns, and allowing mental health to be as important as physical health. 
 
 In this talk, I want to share with you my stories, and information that will help you directly with either yourself or someone you know find a path to happiness.
+
+
+| Conference/Meetup | Accepted  | Presentation Date  |
+|---|---|---|
+|DockerSF Meetup|-|10/10/17|
