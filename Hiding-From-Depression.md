@@ -9,6 +9,6 @@ The truth is, we can't hide. Depression has a way of finding its target regardle
 In this talk, I want to share with you my stories, and information that will help you directly with either yourself or someone you know find a path to happiness.
 
 
-| Conference/Meetup | Presentation Date  |
-|---|---|---|
-|-|-|-|
+| Conference/Meetup | Presentation Date |
+|---|---|
+|-|-|
