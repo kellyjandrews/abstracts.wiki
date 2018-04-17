@@ -4,12 +4,10 @@ This talk will draw parallels between the world of illusion and technology. With
 ## Description
 As Arthur C Clarke 3rd law states - "Any sufficiently advanced technology is indistinguishable from magic". Sometimes we deal with things that feel magical. And at times, they feel like a cruel trick. 
 
+I have been enjoying the art of magic for over 30 years now, and the wonder and amazement I, and others get makes it one of my favorite hobbies. It turns out that magic also has a lot of similarities to many other areas in my life.
+
 The skills required by magic can also be the same as those needed for development, DevOps, and many other technical roles. This talk will highlight those skills and focus on the correlation between the world of illusion and technology. 
 
-I have been enjoying the art of magic for over 30 years now, and the wonder and amazement I, and others get makes it one of my favorite hobbies.
-
-It turns out that magic also has a lot of similarities to many other areas in my life. 
- 
 ## Notes
 During this talk, I will bring some ideas that are very standard in the art of magic to life.
 
