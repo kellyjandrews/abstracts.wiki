@@ -4,7 +4,7 @@ Chatbots are amazing tools that allow you to automate tasks you are doing on a d
 ## Description
 A good Chatbot can manage tasks that don't require human involvement and reduce the amount of overhead required in different processes.  As an integrated part of your overall ChatOps tactics, it can improve many different facets, and reduce overall workloads.
 
-This all-day workshop will cover tons of material to get well on your way to building a chatbot. You can expect to learn the basics to get started as well as integration points with other API's to increase the functionality and have your team on it's way to automating all the things!
+This all-day workshop will cover tons of material to get well on your way to building a chatbot. You can expect to learn the basics to get started as well as integration points with other API's to increase the functionality and have your team on its way to automating all the things!
 
 ## Notes
 Chatbots are a great way for any development or DevOps team to automate tasks that typically fall on one or two people. Building them can seem daunting, but once you get going it's a great way to improve the overall workflow. 
