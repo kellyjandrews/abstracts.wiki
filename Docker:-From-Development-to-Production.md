@@ -9,3 +9,5 @@ https://speakerdeck.com/kellyjandrews/docker-development-to-production
 | Conference/Meetup | Accepted  | Presentation Date  |
 |---|---|---|
 |DockerSF Meetup|-|10/10/17|
+|JazzCon|Y|3/21/18|
+|Windy City Devfest|Y|2/1/19|
