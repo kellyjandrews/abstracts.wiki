@@ -6,7 +6,7 @@ Kelly J Andrews is a developer advocate for Nexmo and has been tinkering with co
 
 It wasn't until building his first webpage in 1997, and trying out JavaScript for the first time that he found a true calling. Kelly now fights for JavaScript, testable code, and fast delivery. 
 
-In his free time you can find him singing karaoke, performing magic, or cheering for the Fighting Irish. Irish.
+In his free time you can find him singing karaoke, performing magic, or cheering for the Fighting Irish.
 
 ### Headshot
 
