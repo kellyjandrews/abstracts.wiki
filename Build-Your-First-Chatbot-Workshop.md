@@ -18,4 +18,4 @@ In this workshop I will be sure to cover the following:
 
 | Conference | Presentation Date  |
 |---|---|
-|KC DevFest|2-9-2019|
+|KC DevFest|2/9/19|
