@@ -6,8 +6,8 @@ In this talk, Kelly will walk through utilizing Docker through the entire develo
 
 https://speakerdeck.com/kellyjandrews/docker-development-to-production
 
-| Conference/Meetup | Accepted  | Presentation Date  |
-|---|---|---|
-|DockerSF Meetup|-|10/10/17|
-|JazzCon|Y|3/21/18|
-|Windy City Devfest|Y|2/1/19|
+| Conference/Meetup | Presentation Date  |
+|---|---|
+|DockerSF Meetup|10/10/17|
+|JazzCon|3/21/18|
+|Windy City Devfest|2/1/19|
