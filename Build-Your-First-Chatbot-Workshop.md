@@ -16,5 +16,6 @@ In this workshop I will be sure to cover the following:
 + Integrate the chatbot with an external api to add additional functionality
 
 
-| Conference | Accepted  | Presentation Date  |
-|---|---|---|
+| Conference | Presentation Date  |
+|---|---|
+|KC DevFest|2-9-2019|
