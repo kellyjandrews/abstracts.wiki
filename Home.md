@@ -10,7 +10,7 @@ In his free time you can find him singing karaoke, performing magic, or cheering
 
 ### Headshot
 
-![](https://en.gravatar.com/userimage/2506523/d9bb31e1ebbde6eea033243020aab523.jpg?size=300)
+![](https://en.gravatar.com/userimage/2506523/c31fa611b64ad9bc662b1f026388c00f.png?size=200)
 
 ### Social Links
 * Twitter: https://twitter.com/kellyjandrews
